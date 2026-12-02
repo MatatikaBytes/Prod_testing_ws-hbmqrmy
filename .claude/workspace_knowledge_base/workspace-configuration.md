@@ -49,7 +49,7 @@ recorded here.
 
 - **Type:** WORKFLOW
 - **Schedule:** none
-- **Data components:** `Warehouse` (target-postgres, matatika)
+- **Data components:** `tap-meltano-cloud` (tap-meltano-cloud, meltanolabs) → `Warehouse` (target-postgres, matatika)
 - **Timeout:** 3600s
 - **Max retries:** 0
 

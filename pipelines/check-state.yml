@@ -5,4 +5,5 @@ timeout: 3600
 max_retries: 0
 script: meltano state list
 data_components:
+- tap-meltano-cloud
 - Warehouse
