@@ -87,6 +87,15 @@ recorded here.
 - **Timeout:** 3600s
 - **Max retries:** 0
 
+### orders--eu (`orders--eu`)
+
+- **Type:** INGESTION
+- **Schedule:** `@daily`
+- **Triggered by:** `meltano-cloud`
+- **Data components:** `tap-meltano-cloud--orders--eu` (tap-meltano-cloud, meltanolabs) → `Warehouse` (target-postgres, matatika)
+- **Timeout:** 3600s
+- **Max retries:** 0
+
 ### Spreadsheet with Gmail Flow (`spreadsheet-with-gmail-flow`)
 
 - **Type:** WORKFLOW

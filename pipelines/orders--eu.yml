@@ -1,0 +1,11 @@
+version: pipelines/v0.1
+type: INGESTION
+label: orders--eu
+schedule: '@daily'
+timeout: 3600
+max_retries: 0
+data_components:
+- tap-meltano-cloud--orders--eu
+- Warehouse
+triggered_by:
+- meltano-cloud

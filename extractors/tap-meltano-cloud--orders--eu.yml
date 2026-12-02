@@ -1,0 +1,7 @@
+plugins:
+  extractors:
+  - name: tap-meltano-cloud--orders--eu
+    inherit_from: tap-meltano-cloud
+    annotations:
+      meltano-cloud:
+        ingestion: orders--eu
