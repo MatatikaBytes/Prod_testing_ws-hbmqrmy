@@ -81,8 +81,7 @@ recorded here.
 
 - **Type:** INGESTION
 - **Schedule:** `@daily`
-- **Data components:** `tap-meltano-cloud--meltano-cloud` (tap-meltano-cloud, meltanolabs) → `Warehouse` (target-postgres, matatika)
-- **Tables loaded:** `analytics.pipeline_jobs`
+- **Data components:** `tap-meltano-cloud` (tap-meltano-cloud, meltanolabs) → `Warehouse` (target-postgres, matatika)
 - **Timeout:** 3600s
 - **Max retries:** 0
 
