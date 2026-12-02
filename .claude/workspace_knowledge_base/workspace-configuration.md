@@ -45,6 +45,14 @@ recorded here.
 
 ## Pipelines
 
+### Check state (`check-state`)
+
+- **Type:** WORKFLOW
+- **Schedule:** none
+- **Data components:** `Warehouse` (target-postgres, matatika)
+- **Timeout:** 3600s
+- **Max retries:** 0
+
 ### Meltano cloud pipeline (`cloud-pipeline`)
 
 - **Type:** WORKFLOW
