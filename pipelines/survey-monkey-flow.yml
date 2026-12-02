@@ -3,6 +3,7 @@ type: WORKFLOW
 label: Survey Monkey flow
 timeout: 3600
 max_retries: 0
+script: meltano state list
 data_components:
 - tap-surveymonkey-privateapp
 - Warehouse
