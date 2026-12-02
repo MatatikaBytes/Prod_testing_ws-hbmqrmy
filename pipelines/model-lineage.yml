@@ -3,12 +3,8 @@ type: WORKFLOW
 label: Model Lineage
 timeout: 3600
 max_retries: 0
+script: meltano state list
 data_components:
 - dbt
 - dbt-artifacts
 - matatika
-actions:
-- dbt:deps
-- dbt:docs-generate
-- dbt-artifacts:convert-matatika
-- matatika:publish
