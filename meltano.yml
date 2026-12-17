@@ -71,5 +71,8 @@ plugins:
   - name: gdrive
     variant: matatika
     pip_url: git+https://github.com/Matatika/utility-gdrive.git@v0.2.0
+  - name: sharepoint
+    variant: meltanolabs
+    pip_url: git+https://github.com/MeltanoLabs/utility-sharepoint.git@v0.1.0
 include_paths:
 - extractors/*.yml

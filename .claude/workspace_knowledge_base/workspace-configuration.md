@@ -18,6 +18,13 @@ recorded here.
 - **Default data store:** Warehouse
 - **State data store:** Warehouse
 
+## Contexts
+
+The workspace's contexts are datasets in `analyze/datasets/`, of two kinds:
+
+- **Organisation contexts**, tagged `#organisation-context`, hold what is true for every question. Read all of them before any work on the data.
+- **Question contexts** are a question (`title`) with the SQL that answers it (`query`); those added in Meltano Cloud are in `analyze/datasets/queries/`. There can be many, so don't read them all: for each question being answered, search them by its words (`grep -rli -e <word> -e <word> analyze/datasets | xargs grep -l '^query:'`, or the MCP tool `find_question_context`) and start from the query of one that asks the same thing.
+
 ## Data stores
 
 - `MotherDuck` (target-motherduck, meltanolabs)
@@ -42,6 +49,7 @@ recorded here.
 - utility `dbt-duckdb` (jwills) — `dbt-core~=1.3.0 dbt-duckdb~=1.3.0 git+https://github.com/meltano/dbt-ext.git@main`
 - utility `gdrive` (matatika) — `git+https://github.com/Matatika/utility-gdrive.git@v0.2.0`
 - utility `matatika` (matatika) — `matatika~=1.17.1`
+- utility `sharepoint` (meltanolabs) — `git+https://github.com/MeltanoLabs/utility-sharepoint.git@v0.1.0`
 
 ## Pipelines
 
