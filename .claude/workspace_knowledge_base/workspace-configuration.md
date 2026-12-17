@@ -127,6 +127,15 @@ The workspace's contexts are datasets in `analyze/datasets/`, of two kinds:
 - **Timeout:** 3600s
 - **Max retries:** 0
 
+### SP (`sp`)
+
+- **Type:** WORKFLOW
+- **Schedule:** none
+- **Data components:** `sharepoint` (sharepoint, meltanolabs)
+- **Actions:** `sharepoint:download`, `sharepoint:list`, `sharepoint:upload`
+- **Timeout:** 3600s
+- **Max retries:** 0
+
 ### Spreadsheet with Gmail Flow (`spreadsheet-with-gmail-flow`)
 
 - **Type:** WORKFLOW
